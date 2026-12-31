@@ -20,7 +20,16 @@
   "lists": {},
   "reasons": {},
   "vipRevoked": [],
-  "grants": [],
+  "grants": [
+    {
+      "id": "gmybqu2x87l03",
+      "to": "H5b0bf03a283d75a9fd15e148b597562d84f013b4fa88042a44214a2619961634",
+      "stars": 500,
+      "note": "ازيك ياذكريا",
+      "t": "2026-12-31",
+      "at": 1798732410957
+    }
+  ],
   "siteControl": {
     "siteTitle": "IWill DO it",
     "bannerText": "",
