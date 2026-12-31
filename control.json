@@ -14,7 +14,9 @@
     }
   },
   "rejected": [],
-  "vipHashes": [],
+  "vipHashes": [
+    "43cabf24c1b9c5d9f1a4034e82f22f5f660f8b83377781b9473b0869270b94c6"
+  ],
   "notes": [],
   "phone": "201123831232",
   "lists": {},
