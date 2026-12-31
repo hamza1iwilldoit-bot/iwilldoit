@@ -1,7 +1,7 @@
 {
   "approved": {
     "H44d82990b60cd47232021327c164a08e9db5d8fd1641a59de447e0c48814c9c0": {
-      "vip": false,
+      "vip": true,
       "date": "2026-12-31"
     }
   },
