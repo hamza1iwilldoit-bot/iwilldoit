@@ -1,0 +1,41 @@
+{
+  "approved": {},
+  "rejected": [],
+  "vipHashes": [],
+  "notes": [],
+  "phone": "201123831232",
+  "lists": {},
+  "reasons": {},
+  "vipRevoked": [],
+  "grants": [],
+  "siteControl": {
+    "siteTitle": "IWill DO it",
+    "bannerText": "",
+    "vipMessage": "",
+    "botOnline": true,
+    "botUrl": "",
+    "botModel": "",
+    "vipPerksEnabled": true,
+    "requireApproval": true,
+    "certStars": 500,
+    "certDays": 7,
+    "showTicker": true,
+    "showQuick": true,
+    "showPomo": true,
+    "showMed": true,
+    "showGal": true,
+    "showVid": true,
+    "showCrown": true,
+    "showSplash": true,
+    "pf": 25,
+    "pb": 5,
+    "sv": {
+      "th": 3,
+      "tm": 2,
+      "tl": 1,
+      "bk": 3,
+      "pm": 2
+    },
+    "tickerSpeed": "80s"
+  }
+}
