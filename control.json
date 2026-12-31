@@ -40,7 +40,7 @@
     "vipPerksEnabled": true,
     "requireApproval": true,
     "certStars": 500,
-    "certDays": 7,
+    "certDays": 1,
     "showTicker": true,
     "showQuick": true,
     "showPomo": true,
